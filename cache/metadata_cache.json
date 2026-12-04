@@ -221,125 +221,6 @@
     "failure_reason": "Could not enrich entry: King2026-av | No DOI available | Title length: 89 chars | Authors: King, Gary, Worthington, Steven | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
     "last_failure_at": "2026-11-28T09:56:49.828350"
   },
-  "49b2cb70274be0d4": {
-    "entry_key": "Kasianenko2026-tn",
-    "entry_title": "Searching for the truth? search engines and their AI affordances’ responses to conspiratorial search practices",
-    "cached_at": "2026-11-03T20:50:00.289416",
-    "metadata": {
-      "abstract": "Search engines are a common pathway to conspiracy theories, and producers of conspiratorial narratives actively encourage users to search for particular terms. Understanding how search engines respond to different information-seeking practices is therefore essential for explaining the dynamics of online conspiracy theories. Existing audits of search engines rarely account for systematic variation in query formulation arising from users’ differing levels of engagement with conspiratorial beliefs, nor do they consider recently introduced AI-powered search features. To address this gap, we developed search query sets informed by conspiratorial and non-conspiratorial information-seeking practices of online forums, using the chemtrails and 15-minute cities conspiracy theories as case studies. We performed algorithmic audits of Google's first-page search results and AI Overview responses. Our findings show substantial differences in the information returned for queries representative of general public information seeking compared with those reflecting conspiratorial perspectives. These differences appear to arise partly from Google's efforts to moderate sensitive topics, but also from the limitations of those interventions in recognising and responding to conspiratorial modes of query formulation. AI Overviews likewise vary according to query framing and generally attempt to debunk conspiratorial claims. However, these responses are often brief, provide limited supporting evidence, and are less effective for the newer 15-minute cities conspiracy theory, suggesting that current AI-mediated search guardrails remain uneven and require further development.",
-      "keywords": [],
-      "doi": "10.1177/1329878x261481856",
-      "doi_url": "https://doi.org/10.1177/1329878x261481856",
-      "url": null,
-      "arxiv_url": null,
-      "pdf_url": null,
-      "publication_date": "2026",
-      "citation_count": 1,
-      "reference_count": 67,
-      "venue": "Media International Australia",
-      "authors": [
-        "Kateryna Kasianenko",
-        "Caroline Gardam",
-        "Katherine M. FitzGerald",
-        "Ashwin Nagappa",
-        "Axel Bruns",
-        "Shir Weinbrand",
-        "Daniel Angus",
-        "Samantha Vilkins",
-        "Abdul Karim Obeid"
-      ],
-      "subjects": [],
-      "is_open_access": null,
-      "source": "crossref",
-      "confidence_score": 0.8285714285714285
-    }
-  },
-  "f350e7c89de92c56": {
-    "entry_key": "Volpe2026-um",
-    "entry_title": "Posting what you know and caring for the niche: How micro-influencers survive platform culture demands",
-    "cached_at": "2026-11-03T20:50:04.449947",
-    "metadata": {
-      "abstract": "In recent years, platforms such as Instagram and TikTok have become central arenas for the performance of identity, consumption, and social values. Within this platformized ecosystem, second-hand fashion has emerged as a highly visible and narrativised content niche, particularly among micro-influencers. While second-hand consumption has long been linked to subcultural distinction and sustainability, its current digital mediation raises new questions about visibility, labour, and legitimacy. This article explores how micro-influencers represent and perform second-hand fashion on Instagram and TikTok and it investigates to what extent these practices reflect niche care and ethical commitment, or rather strategic acts of self-branding under platform pressures. Drawing on digital ethnography and semi-structured interviews, the study analyses how content creators navigate the demands of platform culture while attempting to professionalise their identities. Findings show that second-hand fashion is often selected not purely for ideological reasons, but because it is already familiar and easier to mobilise within the repetitive demands of content production, functioning as a sustainable and recognisable niche. These influencers present their work as a form of care and advocacy, yet such positioning simultaneously functions as reputational labour aimed at achieving visibility and legitimacy. Situated at the intersection of precarity, care, and professionalisation, these practices reveal how affective and ethical narratives are shaped and constrained by platform infrastructures. Rather than viewing these performances as inauthentic, the article argues for their interpretation as complex strategies of survival within the contemporary attention economy.",
-      "keywords": [],
-      "doi": "10.13136/isr.v16i16s.975",
-      "doi_url": "https://doi.org/10.13136/isr.v16i16s.975",
-      "url": "https://italiansociologicalreview.com/ojs/index.php/ISR/article/view/975",
-      "arxiv_url": null,
-      "pdf_url": "https://italiansociologicalreview.com/ojs/index.php/ISR/article/download/975/683",
-      "publication_date": "2025-05-24",
-      "citation_count": 0,
-      "reference_count": null,
-      "venue": "Italian Sociological Review",
-      "authors": [
-        "Camilla Volpe"
-      ],
-      "subjects": [
-        "Situated",
-        "Influencer marketing",
-        "Sociology",
-        "Narrative",
-        "Public relations"
-      ],
-      "is_open_access": true,
-      "source": "openalex",
-      "confidence_score": 0.7999999999999999
-    }
-  },
-  "9559cb3212677059": {
-    "entry_key": "noauthor_undated-yy",
-    "entry_title": "Statistical detectability of coordination",
-    "cached_at": "2026-11-03T20:50:04.746419",
-    "metadata": {
-      "abstract": "Information operations exploit coordinated activity on social media to amplify messages and manipulate public discourse. A common approach to coordination detection is to project account-entity interactions into account similarity networks based on temporal proximity, action counts, or behavioural similarity, and identify dense subgraphs or behavioural clusters. However, the current methodology finds groups of co-activated accounts or partitions all users into most similarly acting clusters, even when the accounts are acting independently of each other or the co-activity is due to some expected source. We formulate coordination detection based on hypothesis testing of account pairs and compare different null models. We connect the resulting pairwise scores to the planted-submatrix detection problem and derive statistical and computational limits as functions of group size, population size, and signal strength. We estimate the signal for 7 modalities of coordination over 26 labelled information-operation datasets, and compare the predicted regime with the performance of recovery heuristics. Our method achieves higher agreement with the labelled ground truth than previously reported, but the choice of null model is important and it changes the regime of most modalities. While it is always possible to extract a set of significantly densely co-acting accounts across nearly all modalities regardless of regime, density alone is uninformative of detection performance, rendering anomalous cluster discovery a poor proxy for recovering an information operation. Detectability boundaries establish whether an operation of a given size and signal can be recovered at all, and how much confidence a flagged group warrants.",
-      "keywords": [],
-      "doi": null,
-      "doi_url": null,
-      "url": null,
-      "arxiv_url": "http://arxiv.org/abs/2610.37970v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.37970v1",
-      "publication_date": "2026-10-27",
-      "citation_count": null,
-      "reference_count": null,
-      "venue": null,
-      "authors": [
-        "Letizia Iannucci",
-        "Antonis Matakos",
-        "Mikko Kivelä"
-      ],
-      "subjects": [
-        "cs.SI"
-      ],
-      "is_open_access": true,
-      "source": "arxiv",
-      "confidence_score": 0.7
-    }
-  },
-  "1f7e8b400b7e9155": {
-    "entry_key": "Rogers2026-zz",
-    "entry_title": "The performance of borderline content on Facebook",
-    "cached_at": "2026-11-03T20:50:09.034180",
-    "metadata": {
-      "abstract": null,
-      "keywords": [],
-      "doi": "10.4324/9781003693192-4",
-      "doi_url": "https://doi.org/10.4324/9781003693192-4",
-      "url": null,
-      "arxiv_url": null,
-      "pdf_url": null,
-      "publication_date": "2026-09-22",
-      "citation_count": 0,
-      "reference_count": 0,
-      "venue": "Content Moderation across Social Media Platforms",
-      "authors": [
-        "Richard Rogers",
-        "Kamila Koronska"
-      ],
-      "subjects": [],
-      "is_open_access": null,
-      "source": "crossref",
-      "confidence_score": 0.86
-    }
-  },
   "5aabf98c7e542430": {
     "entry_key": "Tiggemann2020-sl44",
     "entry_title": "Social media is not real: The effect of ‘Instagram vs reality’ images on women’s social comparison and body image",
@@ -10582,6 +10463,293 @@
       "is_open_access": null,
       "source": "crossref",
       "confidence_score": 0.8666666666666666
+    }
+  },
+  "83a80b3ccbdf5c02": {
+    "entry_key": "Xue2025-bp",
+    "entry_title": "Facts or Feelings? Leveraging Emotionality as a Fact-Checking Strategy on Social Media in the United States",
+    "cached_at": "2026-12-04T01:50:47.016315",
+    "metadata": {
+      "abstract": "Emotionality is a well-established strategy for boosting audience engagement on social media. While fact-checking is positioned to provide objective information, fact-checking posts on social media often involve heightened emotionality. How much emotionality is present and how emotionality influences audience engagement and public sentiment toward fact-checked targets remain largely understudied. Informed by social psychological frameworks explicating message-level factors influencing public engagement and sentiment, the present study examines emotionality in 49,270 fact-checking posts created by 10 United States fact-checking organizations on Facebook from 2017 to 2022. Results showed that emotionality in fact-checking posts significantly increased by 13.5% over the years. Editorial fact-checkers (e.g., Washington Post) used higher levels of emotionality than independent fact-checkers (e.g., snopes.com). Emotionality positively indicated public engagement as predicted. However, in both fact-checked true and false information, emotionality was negatively associated with the public’s sentiment toward fact-checked targets, suggesting a potential spillover effect on stories verified to be true. This study reveals that emotionality in fact-checking posts boosts social media engagement yet with the potential of compromising fact-checking effectiveness.",
+      "keywords": [],
+      "doi": "10.1177/20563051251318172",
+      "doi_url": "https://doi.org/10.1177/20563051251318172",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2025",
+      "citation_count": 4,
+      "reference_count": 75,
+      "venue": "Social Media + Society",
+      "authors": [
+        "Haoning Xue",
+        "Jingwen Zhang",
+        "Xinzhi Zhang"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.85
+    }
+  },
+  "89a0a300264efaf6": {
+    "entry_key": "Bastos2025-ol",
+    "entry_title": "Visual Identities in Troll Farms: The Twitter Moderation Research Consortium",
+    "cached_at": "2026-12-04T01:50:51.791865",
+    "metadata": {
+      "abstract": "The Twitter Moderation Research Consortium is a database of network propaganda and influence operations that includes 115,474 unique Twitter accounts, millions of tweets, and over one terabyte of media removed from the platform between 2017 and 2022. We probe this database using Google’s Vision API and Keras with TensorFlow to test whether foreign influence operations can be identified based on the visual presentation of fake user profiles emphasizing gender, race, camera angle, sensuality, and emotion. Our results show that sensuality is a variable associated with operations that replicate the Kremlin-linked Internet Research Agency campaign, being particularly prevalent in influence operations that targeted communities in North and South America, but also in Indonesia, Turkey, and Pakistan. Our results also show that the visual identities of fake social media profiles are predictive of influence operations given their reliance on selfies, sensual young women, K-pop aesthetics, or alternatively nationalistic iconography overlaid with text to convey ideological positioning.",
+      "keywords": [],
+      "doi": "10.1177/20563051251323652",
+      "doi_url": "https://doi.org/10.1177/20563051251323652",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2025",
+      "citation_count": 1,
+      "reference_count": 58,
+      "venue": "Social Media + Society",
+      "authors": [
+        "Marco Bastos"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.8999999999999999
+    }
+  },
+  "49b2cb70274be0d4": {
+    "entry_key": "Kasianenko2026-tn",
+    "entry_title": "Searching for the truth? search engines and their AI affordances’ responses to conspiratorial search practices",
+    "cached_at": "2026-12-04T01:50:53.357527",
+    "metadata": {
+      "abstract": "Search engines are a common pathway to conspiracy theories, and producers of conspiratorial narratives actively encourage users to search for particular terms. Understanding how search engines respond to different information-seeking practices is therefore essential for explaining the dynamics of online conspiracy theories. Existing audits of search engines rarely account for systematic variation in query formulation arising from users’ differing levels of engagement with conspiratorial beliefs, nor do they consider recently introduced AI-powered search features. To address this gap, we developed search query sets informed by conspiratorial and non-conspiratorial information-seeking practices of online forums, using the chemtrails and 15-minute cities conspiracy theories as case studies. We performed algorithmic audits of Google's first-page search results and AI Overview responses. Our findings show substantial differences in the information returned for queries representative of general public information seeking compared with those reflecting conspiratorial perspectives. These differences appear to arise partly from Google's efforts to moderate sensitive topics, but also from the limitations of those interventions in recognising and responding to conspiratorial modes of query formulation. AI Overviews likewise vary according to query framing and generally attempt to debunk conspiratorial claims. However, these responses are often brief, provide limited supporting evidence, and are less effective for the newer 15-minute cities conspiracy theory, suggesting that current AI-mediated search guardrails remain uneven and require further development.",
+      "keywords": [],
+      "doi": "10.1177/1329878x261481856",
+      "doi_url": "https://doi.org/10.1177/1329878x261481856",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2026",
+      "citation_count": 1,
+      "reference_count": 67,
+      "venue": "Media International Australia",
+      "authors": [
+        "Kateryna Kasianenko",
+        "Caroline Gardam",
+        "Katherine M. FitzGerald",
+        "Ashwin Nagappa",
+        "Axel Bruns",
+        "Shir Weinbrand",
+        "Daniel Angus",
+        "Samantha Vilkins",
+        "Abdul Karim Obeid"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.8285714285714285
+    }
+  },
+  "2095a192035f6204": {
+    "entry_key": "Gagrcin2026-zf",
+    "entry_title": "Algorithmic media use and algorithm literacy: An integrative literature review",
+    "cached_at": "2026-12-04T01:50:58.804063",
+    "metadata": {
+      "abstract": "Algorithms profoundly shape user experiences on digital platforms, raising concerns about their negative impacts and highlighting the importance of algorithm literacy. Research on individuals’ understanding of algorithms and their effects is expanding rapidly but lacks a cohesive framework. We conducted a systematic integrative literature review across social sciences and humanities (n = 169), addressing algorithm literacy in terms of its key conceptualizations and the endogenous, exogenous, and personal factors that influence it. We argue that existing research can be framed in terms of experiential learning cycles and outline how this approach can be beneficial for acquiring algorithm literacy. Finally, we propose a future research agenda that includes defining core competencies relevant to algorithm literacy, standardization of measures, integrating subjective and factual aspects of algorithm literacy, and task- and domain-specific approaches.",
+      "keywords": [],
+      "doi": "10.1177/14614448241291137",
+      "doi_url": "https://doi.org/10.1177/14614448241291137",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2026",
+      "citation_count": 51,
+      "reference_count": 98,
+      "venue": "New Media &amp; Society",
+      "authors": [
+        "Emilija Gagrčin",
+        "Teresa K. Naab",
+        "Maria F. Grub"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.83
+    }
+  },
+  "1f7e8b400b7e9155": {
+    "entry_key": "Rogers2026-zz",
+    "entry_title": "The performance of borderline content on Facebook",
+    "cached_at": "2026-12-04T01:51:02.593765",
+    "metadata": {
+      "abstract": "Facebook’s content moderation has been the source of critical study for some years now. The platform has been the site of Russian disinformation campaigns, “fake news” infestations, disproportionate engagement by “right-wing commentators” and other moderation challenges for both extreme as well as borderline content. This piece takes up the performance of this type of content, revisiting a well-known methodology from data journalism deployed to study it. Following in the footsteps of Craig Silverman’s 2016 investigation that ushered in the “fake news” crisis, and revisited in 2020 with some methodological and definitional refinements, we reopen the question of the performance of borderline content on Facebook in the run-up to the 2024 U.S. presidential elections. How well does it perform? We find that it is outperformed by mainstream content compared to 2016 and 2020. In our findings, we contextualize Meta’s efforts to “depoliticise” platform content, especially around election time. We conclude with the implications of such internal programming, especially on research data access and Meta’s emphasis on content-agnostic adjudication, which allows much of what was once removed to remain on-platform.",
+      "keywords": [],
+      "doi": "10.4324/9781003693192-4",
+      "doi_url": "https://doi.org/10.4324/9781003693192-4",
+      "url": "https://doi.org/10.4324/9781003693192-4",
+      "arxiv_url": null,
+      "pdf_url": "https://api.taylorfrancis.com/content/chapters/edit/download?identifierName=doi&identifierValue=10.4324/9781003693192-4&type=chapterpdf",
+      "publication_date": "2026-09-22",
+      "citation_count": 0,
+      "reference_count": null,
+      "venue": "Routledge eBooks",
+      "authors": [
+        "Richard Rogers",
+        "Kamila Koronska"
+      ],
+      "subjects": [
+        "Disinformation",
+        "Moderation",
+        "Mainstream",
+        "Content (measure theory)",
+        "Content analysis"
+      ],
+      "is_open_access": true,
+      "source": "openalex",
+      "confidence_score": 0.76
+    }
+  },
+  "835e73496563a8ea": {
+    "entry_key": "Bastos2026-qs",
+    "entry_title": "So Long Twitter, and Thanks for All the Tweets",
+    "cached_at": "2026-12-04T01:51:04.843677",
+    "metadata": {
+      "abstract": null,
+      "keywords": [],
+      "doi": "10.4324/9781003359524-28",
+      "doi_url": "https://doi.org/10.4324/9781003359524-28",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2026-06-24",
+      "citation_count": 0,
+      "reference_count": 0,
+      "venue": "The Routledge Companion to Social Media and Politics",
+      "authors": [
+        "Marco Bastos"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.7999999999999999
+    }
+  },
+  "3791d3962c3e3e2d": {
+    "entry_key": "Ventura2025-sw",
+    "entry_title": "Misinformation beyond traditional feeds: Evidence from a WhatsApp deactivation experiment in Brazil",
+    "cached_at": "2026-12-04T01:51:09.939085",
+    "metadata": {
+      "abstract": null,
+      "keywords": [],
+      "doi": "10.1086/737172",
+      "doi_url": "https://doi.org/10.1086/737172",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2025-06-12",
+      "citation_count": 4,
+      "reference_count": 48,
+      "venue": "The Journal of Politics",
+      "authors": [
+        "Tiago Ventura",
+        "Rajeshwari Majumdar",
+        "Jonathan Nagler",
+        "Joshua A. Tucker"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.83
+    }
+  },
+  "f350e7c89de92c56": {
+    "entry_key": "Volpe2026-um",
+    "entry_title": "Posting what you know and caring for the niche: How micro-influencers survive platform culture demands",
+    "cached_at": "2026-12-04T01:51:11.191234",
+    "metadata": {
+      "abstract": "In recent years, platforms such as Instagram and TikTok have become central arenas for the performance of identity, consumption, and social values. Within this platformized ecosystem, second-hand fashion has emerged as a highly visible and narrativised content niche, particularly among micro-influencers. While second-hand consumption has long been linked to subcultural distinction and sustainability, its current digital mediation raises new questions about visibility, labour, and legitimacy. This article explores how micro-influencers represent and perform second-hand fashion on Instagram and TikTok and it investigates to what extent these practices reflect niche care and ethical commitment, or rather strategic acts of self-branding under platform pressures. Drawing on digital ethnography and semi-structured interviews, the study analyses how content creators navigate the demands of platform culture while attempting to professionalise their identities. Findings show that second-hand fashion is often selected not purely for ideological reasons, but because it is already familiar and easier to mobilise within the repetitive demands of content production, functioning as a sustainable and recognisable niche. These influencers present their work as a form of care and advocacy, yet such positioning simultaneously functions as reputational labour aimed at achieving visibility and legitimacy. Situated at the intersection of precarity, care, and professionalisation, these practices reveal how affective and ethical narratives are shaped and constrained by platform infrastructures. Rather than viewing these performances as inauthentic, the article argues for their interpretation as complex strategies of survival within the contemporary attention economy.",
+      "keywords": [],
+      "doi": "10.13136/isr.v16i16s.975",
+      "doi_url": "https://doi.org/10.13136/isr.v16i16s.975",
+      "url": "https://italiansociologicalreview.com/ojs/index.php/ISR/article/view/975",
+      "arxiv_url": null,
+      "pdf_url": "https://italiansociologicalreview.com/ojs/index.php/ISR/article/download/975/683",
+      "publication_date": "2026-05-12",
+      "citation_count": 1,
+      "reference_count": null,
+      "venue": "Italian Sociological Review",
+      "authors": [
+        "Camilla Volpe"
+      ],
+      "subjects": [
+        "Situated",
+        "Influencer marketing",
+        "Sociology",
+        "Narrative",
+        "Public relations"
+      ],
+      "is_open_access": true,
+      "source": "openalex",
+      "confidence_score": 0.7999999999999999
+    }
+  },
+  "64d053c10c73e032": {
+    "entry_key": "Zhao2026-hd",
+    "entry_title": "Demystifying hashtag hijacking in the public opinion game: attention, narratives, and social bots",
+    "cached_at": "2026-12-04T01:51:17.460447",
+    "metadata": {
+      "abstract": null,
+      "keywords": [],
+      "doi": "10.1080/1369118x.2025.2531130",
+      "doi_url": "https://doi.org/10.1080/1369118x.2025.2531130",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2026-01-25",
+      "citation_count": 7,
+      "reference_count": 66,
+      "venue": "Information, Communication &amp; Society",
+      "authors": [
+        "Bei Zhao",
+        "Wujiong Ren",
+        "Yuan He",
+        "Hongzhong Zhang"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.8333333333333333
+    }
+  },
+  "d3585c5ddff7258a": {
+    "entry_key": "Osman2026-slc6",
+    "entry_title": "Whose Side Are You On? A Framework and Benchmark for Assessing LLM Political Stances through Politicians Social Media Posts",
+    "cached_at": "2026-12-04T01:51:17.774984",
+    "metadata": {
+      "abstract": "Large language models (LLMs) increasingly participate in political discussions, making it important to understand which positions they support or oppose. We propose a framework for assessing LLMs' political stances through simulated social media interactions. The framework uses politicians' posts and multiple prompting methods to identify consistently expressed stances. Using this framework, we construct WorldPOLL, comprising 4,600 political posts from X/Twitter collected from approximately 200 politicians representing ruling and opposition blocs across 23 countries. Our quantitative analysis shows how support and opposition vary across models, countries, and political directions, while our qualitative analysis identifies the political views and policies models support or oppose. Together, these analyses reveal shared positions across models and differences across national contexts. We also examine whether models express consistent stances across prompting methods, investigate the reasons for disagreement, and assess the effects of model size and instruction tuning in stance inconsistency. WorldPOLL offers a practical way to measure LLM political tendencies, identify the views behind them, and assess their consistency in real-world political discussions.",
+      "keywords": [],
+      "doi": null,
+      "doi_url": null,
+      "url": null,
+      "arxiv_url": "http://arxiv.org/abs/2611.34098v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.34098v1",
+      "publication_date": "2026-11-25",
+      "citation_count": null,
+      "reference_count": null,
+      "venue": null,
+      "authors": [
+        "Mohamed Osman",
+        "Mucahid Kutlu",
+        "Tamer Elsayed",
+        "Saban Kardas"
+      ],
+      "subjects": [
+        "cs.SI",
+        "cs.AI"
+      ],
+      "is_open_access": true,
+      "source": "arxiv",
+      "confidence_score": 0.835
     }
   }
 }

@@ -1,16 +1,6 @@
 {
-  "last_ts": "1796232497.073809",
-  "pending": {
-    "1796232497.073809": {
-      "channel_id": "C0BDU82EBHQ",
-      "user": "U01DXTA595Z",
-      "text": "<https://www.cambridge.org/core/services/aop-cambridge-core/content/view/6B1BBF392EAF405E3C9328DA3ED1B394/S205012422610054Xa.pdf/mapping-and-measuring-topological-polarization-an-embedding-based-approach-for-social-networks.pdf|cambridge.org/core/services/…/mapping-and-measuring-topological-polarization-an-embedding-based-approach-for-social-networks.pdf>",
-      "permalink": "https://minesmd.slack.com/archives/C0BDU82EBHQ/p1796232497073809",
-      "first_seen": "2026-12-03T00:55:08.858114+00:00",
-      "doi": null,
-      "arxiv_id": null
-    }
-  },
+  "last_ts": "1796311573.586859",
+  "pending": {},
   "processed": {
     "1782728446.616189": "Katzenbach2026-sl2e",
     "1782736288.665349": "Slack1782736288-sl09",
@@ -52,7 +42,9 @@
     "1793975202.912549": "Chancellor2026-sld9",
     "1794038915.472379": "Rieder2020-sl35",
     "1795083659.339679": "Messing2026-sl63",
-    "1795082973.979639": "Hu2026-sl26"
+    "1795082973.979639": "Hu2026-sl26",
+    "1796232497.073809": "Slack1796232497-sl32",
+    "1796311573.586859": "Osman2026-slc6"
   },
   "processed_meta": {
     "Katzenbach2026-sl2e": {
@@ -359,6 +351,22 @@
       "ts": "1795082973.979639",
       "permalink": "https://minesmd.slack.com/archives/C0BDU82EBHQ/p1795082973979639",
       "pdf_source": "slack_attachment_followup",
+      "submitted_by": "GiadaM. / Uniurb",
+      "submitted_by_id": "UR3895TML"
+    },
+    "Slack1796232497-sl32": {
+      "channel_id": "C0BDU82EBHQ",
+      "ts": "1796232497.073809",
+      "permalink": "https://minesmd.slack.com/archives/C0BDU82EBHQ/p1796232497073809",
+      "pdf_source": "slack_attachment_followup",
+      "submitted_by": "Nicola Righetti",
+      "submitted_by_id": "U01DXTA595Z"
+    },
+    "Osman2026-slc6": {
+      "channel_id": "C0BDU82EBHQ",
+      "ts": "1796311573.586859",
+      "permalink": "https://minesmd.slack.com/archives/C0BDU82EBHQ/p1796311573586859",
+      "pdf_source": "arxiv",
       "submitted_by": "GiadaM. / Uniurb",
       "submitted_by_id": "UR3895TML"
     }
