@@ -3066,11 +3066,11 @@
   "27b58beffba2e773": {
     "entry_key": "Simon2012-pe",
     "entry_title": "Generative AI and News Report 2026: From standalone tools to information infrastructure",
-    "cached_at": "2026-12-02T02:09:02.700794",
+    "cached_at": "2026-12-09T07:50:05.482871",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Simon2012-pe | No DOI available | Title length: 87 chars | Authors: Simon, Felix, Nielsen, Rasmus Kleis... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-02T02:09:02.700803"
+    "last_failure_at": "2026-12-09T07:50:05.482880"
   },
   "320f29b1876c1657": {
     "entry_key": "Fenis2027-sv",
@@ -3790,11 +3790,11 @@
   "db0f972c7ed5152b": {
     "entry_key": "Hackenburg2026-ud",
     "entry_title": "AI systems out-persuade expert humans",
-    "cached_at": "2026-12-02T02:04:48.758871",
+    "cached_at": "2026-12-09T07:50:00.070986",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Hackenburg2026-ud | No DOI available | Title length: 37 chars | Authors: Hackenburg, Kobi, Wagner, Caroline... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-02T02:04:48.758879"
+    "last_failure_at": "2026-12-09T07:50:00.070994"
   },
   "bfa1f148354f42bd": {
     "entry_key": "Heiss2026-qv",
@@ -5270,11 +5270,11 @@
   "f8bb1580430f5ff0": {
     "entry_key": "Nascimento2026-se",
     "entry_title": "Coordinated behavior on far-right WhatsApp groups",
-    "cached_at": "2026-12-02T02:09:08.958692",
+    "cached_at": "2026-12-09T07:50:11.786940",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Nascimento2026-se | No DOI available | Title length: 49 chars | Authors: Nascimento, Fernanda, Monteiro, Jose Maria... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-02T02:09:08.958700"
+    "last_failure_at": "2026-12-09T07:50:11.786949"
   },
   "4aa80c342f5a3f46": {
     "entry_key": "Katzenbach2026-sl2e",
@@ -5941,11 +5941,33 @@
   "baf4a54fa3c2ae36": {
     "entry_key": "Nizzoli2020-cf",
     "entry_title": "Coordinated Behavior on Social Media in 2019 UK General Election",
-    "cached_at": "2026-12-02T02:10:33.387495",
-    "metadata": null,
-    "failed": true,
-    "failure_reason": "Could not enrich entry: Nizzoli2020-cf | No DOI available | Title length: 64 chars | Authors: Nizzoli, L, Tardelli, S... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-02T02:10:33.387503"
+    "cached_at": "2026-12-09T07:50:21.890291",
+    "metadata": {
+      "abstract": "Coordinated online behaviors are an essential part of information and influence operations, as they allow a more effective disinformation's spread. Most studies on coordinated behaviors involved manual investigations, and the few existing computational approaches make bold assumptions or oversimplify the problem to make it tractable. Here, we propose a new network-based framework for uncovering and studying coordinated behaviors on social media. Our research extends existing systems and goes beyond limiting binary classifications of coordinated and uncoordinated behaviors. It allows to expose different coordination patterns and to estimate the degree of coordination that characterizes diverse communities. We apply our framework to a dataset collected during the 2019 UK General Election, detecting and characterizing coordinated communities that participated in the electoral debate. Our work conveys both theoretical and practical implications and provides more nuanced and fine-grained results for studying online information manipulation.",
+      "keywords": [],
+      "doi": null,
+      "doi_url": null,
+      "url": null,
+      "arxiv_url": "http://arxiv.org/abs/2008.08370v2",
+      "pdf_url": "https://arxiv.org/pdf/2008.08370v2",
+      "publication_date": "2020-08-19",
+      "citation_count": null,
+      "reference_count": null,
+      "venue": "Proc. AAAI Intl. Conference on Web and Social Media (ICWSM) 2021",
+      "authors": [
+        "Leonardo Nizzoli",
+        "Serena Tardelli",
+        "Marco Avvenuti",
+        "Stefano Cresci",
+        "Maurizio Tesconi"
+      ],
+      "subjects": [
+        "cs.SI"
+      ],
+      "is_open_access": true,
+      "source": "arxiv",
+      "confidence_score": 0.7
+    }
   },
   "9b02d2d314e03ade": {
     "entry_key": "Guess2021-ym",
@@ -10666,6 +10688,43 @@
       "is_open_access": true,
       "source": "crossref+openalex",
       "confidence_score": null
+    }
+  },
+  "7063d301570ced8a": {
+    "entry_key": "Colombo2026-hw",
+    "entry_title": "Mapping Italy’s most engaged-with actors on social media. An ecosystem perspective and its relevance for political communication",
+    "cached_at": "2026-12-09T07:50:14.998834",
+    "metadata": null,
+    "failed": true,
+    "failure_reason": "Could not enrich entry: Colombo2026-hw | No DOI available | Title length: 128 chars | Authors: Colombo, Arianna, Bordignon, Margherita... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
+    "last_failure_at": "2026-12-09T07:50:14.998842"
+  },
+  "ab771f349e18d080": {
+    "entry_key": "Heft2026-xm",
+    "entry_title": "Conspiracy convergence? Tracing characteristics and dynamics of conspiracy-related reporting in US far-right hyperpartisan and legacy media",
+    "cached_at": "2026-12-09T07:50:21.754052",
+    "metadata": {
+      "abstract": "This article examines the characteristics and dynamics of conspiracy-related reporting in U.S. far-right hyperpartisan online and legacy media. Drawing on perspectives of a networked news ecology and media convergence, we analyze content related to the so-called “Great Replacement” and “New World Order” conspiracy theories from hyperpartisan (Breitbart, InfoWars, The Blaze, The Daily Caller, and Gateway Pundit) and legacy media ( The New York Times , The Wall Street Journal , the Washington Post , and USA Today ) between 2011 and 2021. By combining large-scale computational topic modeling and large language model classifiers with statistical analysis of temporal trends, we comparatively examine differences and convergences in when these conspiracy theories become salient, the topic contexts under which convergence occurs, and in how the two media types present this content. Our results show that (1) conspiracy-related reporting thrives in far-right hyperpartisan online media but has also increased in legacy media, (2) specific topic contexts and strategic moments drive attention convergence between far-right and legacy media, and (3) the journalistic function of legacy media remains largely intact, with hyperpartisan media fueling conspiracy narration while legacy media maintain their neutral lens. Overall, our findings provide detailed insights into the contextual conditions under which conspiracy-related content spreads to broader audiences. The findings also underscore the role of different media logics in normalizing this content.",
+      "keywords": [],
+      "doi": "10.1177/19401612261505959",
+      "doi_url": "https://doi.org/10.1177/19401612261505959",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2026-12-03",
+      "citation_count": 0,
+      "reference_count": 65,
+      "venue": "The International Journal of Press/Politics",
+      "authors": [
+        "Annett Heft",
+        "Juni Schindler",
+        "Kilian Buehling",
+        "Curd Knüpfer"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.8333333333333333
     }
   }
 }
