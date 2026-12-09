@@ -10726,5 +10726,31 @@
       "source": "crossref",
       "confidence_score": 0.8333333333333333
     }
+  },
+  "dfeec31654158d87": {
+    "entry_key": "Kokavka2026-eh",
+    "entry_title": "Who is falling for foreign influence? Studying how U.S. voters interact with foreign influence accounts on Twitter",
+    "cached_at": "2026-12-09T23:11:57.473306",
+    "metadata": {
+      "abstract": "The long-term, long-tail characteristics of voters who interact with foreign influence accounts on social media are relatively understudied. We leveraged a panel of 664,744 registered U.S. voters on Twitter (now X) and their activity over four years (2017–2021) to study how they interacted with Twitter-identified covert state-sponsored information operation (InfoOps) accounts. We found that 3.8% of U.S. voters directly followed a foreign influence account, but far fewer received their content during the 2020 election weeks, likely due to platform interventions. Those following InfoOps were older, unverified users who followed many accounts and received more political content from their network.",
+      "keywords": [],
+      "doi": "10.37016/mr-2020-217",
+      "doi_url": "https://doi.org/10.37016/mr-2020-217",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2026-12-08",
+      "citation_count": 0,
+      "reference_count": 30,
+      "venue": "Harvard Kennedy School Misinformation Review",
+      "authors": [
+        "May Noa Kokavka",
+        "Nir Grinberg"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.85
+    }
   }
 }
