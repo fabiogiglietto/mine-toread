@@ -258,5 +258,15 @@
       "license": "cc-by",
       "host_type": "publisher"
     }
+  },
+  "10.1177/02673231231217378": {
+    "cached_at": "2026-12-11T21:45:58.302785",
+    "result": {
+      "doi": "10.1177/02673231231217378",
+      "is_oa": false,
+      "best_oa_pdf_url": null,
+      "license": null,
+      "host_type": null
+    }
   }
 }

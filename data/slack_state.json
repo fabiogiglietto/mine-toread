@@ -1,6 +1,16 @@
 {
-  "last_ts": "1796311573.586859",
-  "pending": {},
+  "last_ts": "1796987795.502129",
+  "pending": {
+    "1796987795.502129": {
+      "channel_id": "C0BDU82EBHQ",
+      "user": "UR3895TML",
+      "text": "<https://journals.sagepub.com/doi/abs/10.1177/02673231231217378|journals.sagepub.com/doi/abs/10.1177/02673231231217378>",
+      "permalink": "https://minesmd.slack.com/archives/C0BDU82EBHQ/p1796987795502129",
+      "first_seen": "2026-12-11T21:45:58.350925+00:00",
+      "doi": "10.1177/02673231231217378",
+      "arxiv_id": null
+    }
+  },
   "processed": {
     "1782728446.616189": "Katzenbach2026-sl2e",
     "1782736288.665349": "Slack1782736288-sl09",
