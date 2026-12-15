@@ -10831,5 +10831,31 @@
       "source": "crossref",
       "confidence_score": 0.823076923076923
     }
+  },
+  "39ea5b8ada47138a": {
+    "entry_key": "Bennett2024-sl78",
+    "entry_title": "Communication and democratic erosion: The rise of illiberal public spheres",
+    "cached_at": "2026-12-15T06:18:50.313263",
+    "metadata": {
+      "abstract": "In recent years, many once stable democracies have experienced various degrees of disruptive communication, along with the erosion of core institutions such as the press, elections, courts, and the rights of citizens. We propose a framework to compare the logics of illiberal and liberal democratic communication and contrast traditionally dominant communication norms of tolerance, civility, responsiveness, and reasoned resolution of differences in liberal democracies with transgressions of those norms by illiberal rightwing movements, parties, leaders, and voters. We suggest that unlike ‘counter publics’ that seek inclusion in liberal democratic systems, engagement with illiberal communication creates “transgressive publics” that attempt to exclude others in the process of promoting ethnic and religious nationalism. This framework offers a corrective to recent scholarship on democratic public spheres that focuses mainly on why the ideals of more inclusive and egalitarian communication are ever more remote. We shift the focus to the systematic disruptions of mainstream public communication and the authority of public institutions. Our analysis develops a broader theoretical context in which interactions between illiberal leaders and publics occur, with the aim of understanding national variations in how communication systems contribute to democratic erosion.",
+      "keywords": [],
+      "doi": "10.1177/02673231231217378",
+      "doi_url": "https://doi.org/10.1177/02673231231217378",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2024",
+      "citation_count": 51,
+      "reference_count": 75,
+      "venue": "European Journal of Communication",
+      "authors": [
+        "W Lance Bennett",
+        "Marianne Kneuer"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": null
+    }
   }
 }

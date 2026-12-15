@@ -1,13 +1,13 @@
 {
-  "last_ts": "1796987795.502129",
+  "last_ts": "1797248196.230519",
   "pending": {
-    "1796987795.502129": {
+    "1797248196.230519": {
       "channel_id": "C0BDU82EBHQ",
       "user": "UR3895TML",
-      "text": "<https://journals.sagepub.com/doi/abs/10.1177/02673231231217378|journals.sagepub.com/doi/abs/10.1177/02673231231217378>",
-      "permalink": "https://minesmd.slack.com/archives/C0BDU82EBHQ/p1796987795502129",
-      "first_seen": "2026-12-11T21:45:58.350925+00:00",
-      "doi": "10.1177/02673231231217378",
+      "text": "<https://www.pnas.org/doi/10.1073/pnas.2025334119|pnas.org/doi/10.1073/pnas.2025334119>",
+      "permalink": "https://minesmd.slack.com/archives/C0BDU82EBHQ/p1797248196230519",
+      "first_seen": "2026-12-15T06:18:47.956577+00:00",
+      "doi": "10.1073/pnas.2025334119",
       "arxiv_id": null
     }
   },
@@ -54,7 +54,8 @@
     "1795083659.339679": "Messing2026-sl63",
     "1795082973.979639": "Hu2026-sl26",
     "1796232497.073809": "Slack1796232497-sl32",
-    "1796311573.586859": "Osman2026-slc6"
+    "1796311573.586859": "Osman2026-slc6",
+    "1796987795.502129": "Bennett2024-sl78"
   },
   "processed_meta": {
     "Katzenbach2026-sl2e": {
@@ -377,6 +378,14 @@
       "ts": "1796311573.586859",
       "permalink": "https://minesmd.slack.com/archives/C0BDU82EBHQ/p1796311573586859",
       "pdf_source": "arxiv",
+      "submitted_by": "GiadaM. / Uniurb",
+      "submitted_by_id": "UR3895TML"
+    },
+    "Bennett2024-sl78": {
+      "channel_id": "C0BDU82EBHQ",
+      "ts": "1796987795.502129",
+      "permalink": "https://minesmd.slack.com/archives/C0BDU82EBHQ/p1796987795502129",
+      "pdf_source": "slack_attachment_followup",
       "submitted_by": "GiadaM. / Uniurb",
       "submitted_by_id": "UR3895TML"
     }

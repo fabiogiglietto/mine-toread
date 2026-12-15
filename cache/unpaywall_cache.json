@@ -268,5 +268,15 @@
       "license": null,
       "host_type": null
     }
+  },
+  "10.1073/pnas.2025334119": {
+    "cached_at": "2026-12-15T06:18:47.826831",
+    "result": {
+      "doi": "10.1073/pnas.2025334119",
+      "is_oa": true,
+      "best_oa_pdf_url": null,
+      "license": "cc-by-nc-nd",
+      "host_type": "publisher"
+    }
   }
 }
