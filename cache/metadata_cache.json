@@ -2,83 +2,83 @@
   "c5a7d0326e1f61c6": {
     "entry_key": "Kristensen2025-ni",
     "entry_title": "Platform polarization. Do alternative platforms drive discursive polarization?",
-    "cached_at": "2026-12-08T11:51:11.907995",
+    "cached_at": "2026-12-16T02:32:46.040501",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Kristensen2025-ni | No DOI available | Title length: 78 chars | Authors: Kristensen, Jakob Bæk, Kristensen, Jakob Bæk | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-08T11:51:11.908002"
+    "last_failure_at": "2026-12-16T02:32:46.040506"
   },
   "65d46046ae1c898f": {
     "entry_key": "Gaw2025-ru",
     "entry_title": "Influence operations as brokerage: Political-economic infrastructures of manipulation in the 2022 Philippine elections",
-    "cached_at": "2026-12-08T11:51:43.764723",
+    "cached_at": "2026-12-16T02:32:49.227073",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Gaw2025-ru | No DOI available | Title length: 118 chars | Authors: Gaw, Fatima, Agonos, Mariam Jayne... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-08T11:51:43.764731"
+    "last_failure_at": "2026-12-16T02:32:49.227080"
   },
   "b41f425da41887a0": {
     "entry_key": "Marwick2025-vx",
     "entry_title": "True costs of misinformation| mountains of evidence: Processual “redpilling” as a Socio-technical effect of disinformation",
-    "cached_at": "2026-12-08T11:51:30.470201",
+    "cached_at": "2026-12-16T02:32:52.332906",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Marwick2025-vx | No DOI available | Title length: 122 chars | Authors: Marwick, Alice E, Furl, Katherine | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-08T11:51:30.470208"
+    "last_failure_at": "2026-12-16T02:32:52.332914"
   },
   "657c6670d7b624b8": {
     "entry_key": "noauthor_undated-fm",
     "entry_title": "Volume 7 issue 2 article 4",
-    "cached_at": "2026-12-08T11:52:09.765317",
+    "cached_at": "2026-12-16T02:32:40.282134",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: noauthor_undated-fm | No DOI available | Title length: 26 chars | No authors available | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-08T11:52:09.765325"
+    "last_failure_at": "2026-12-16T02:32:40.282144"
   },
   "9195fcc80574052b": {
     "entry_key": "Vincent_undated-re",
     "entry_title": "What our second measurement says about misinformation on major platforms in Europe",
-    "cached_at": "2026-12-08T11:51:54.496220",
+    "cached_at": "2026-12-16T02:32:55.420888",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Vincent_undated-re | No DOI available | Title length: 82 chars | Authors: Vincent, Emmanuel, Crisan, Daiana | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-08T11:51:54.496232"
+    "last_failure_at": "2026-12-16T02:32:55.420896"
   },
   "fac502d9bb5bbba8": {
     "entry_key": "UnknownUnknown-db",
     "entry_title": "What 81,000 people told us about the economics of AI",
-    "cached_at": "2026-12-08T11:52:05.155093",
+    "cached_at": "2026-12-16T02:33:06.586583",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: UnknownUnknown-db | No DOI available | Title length: 52 chars | No authors available | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-08T11:52:05.155100"
+    "last_failure_at": "2026-12-16T02:33:06.586591"
   },
   "fc9373f3342e79d3": {
     "entry_key": "Gottfried2026-ww",
     "entry_title": "Americans and AI 2026: Chatbots, Smart Devices and Views on Impact",
-    "cached_at": "2026-12-08T11:51:50.908583",
+    "cached_at": "2026-12-16T02:33:09.626668",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Gottfried2026-ww | No DOI available | Title length: 66 chars | Authors: Gottfried, Jeffrey, Bishop, William... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-08T11:51:50.908591"
+    "last_failure_at": "2026-12-16T02:33:09.626676"
   },
   "06e15083ae69cfa5": {
     "entry_key": "Hinck2026-yj",
     "entry_title": "Where's the Evidence that Respondents Understand Your Survey Questions?",
-    "cached_at": "2026-12-08T11:51:59.255104",
+    "cached_at": "2026-12-16T02:33:12.645103",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Hinck2026-yj | No DOI available | Title length: 71 chars | Authors: Hinck, Musashi, King, Gary... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-08T11:51:59.255112"
+    "last_failure_at": "2026-12-16T02:33:12.645111"
   },
   "667a9bec772d1fb6": {
     "entry_key": "Elfes2026-jb",
     "entry_title": "On narrative: The rhetorical mechanisms of online polarisation",
-    "cached_at": "2026-12-08T11:44:38.682009",
+    "cached_at": "2026-12-16T02:33:03.551479",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Elfes2026-jb | No DOI available | Title length: 62 chars | Authors: Elfes, Jan, Bastos, Marco... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-08T11:44:38.682017"
+    "last_failure_at": "2026-12-16T02:33:03.551489"
   },
   "5665a7d9ebaadc6f": {
     "entry_key": "Messing2014-jc",
@@ -215,11 +215,11 @@
   "3cddee86d2b1320d": {
     "entry_key": "King2026-av",
     "entry_title": "AI article reviews dominate human peer reviews at their best: Evidence and policy choices",
-    "cached_at": "2026-12-08T11:51:34.701062",
+    "cached_at": "2026-12-16T02:33:15.680524",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: King2026-av | No DOI available | Title length: 89 chars | Authors: King, Gary, Worthington, Steven | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-08T11:51:34.701069"
+    "last_failure_at": "2026-12-16T02:33:15.680532"
   },
   "161e106bac6645bb": {
     "entry_key": "van-Eck2026-xg",
@@ -9507,11 +9507,29 @@
   "f83d2c7595f06278": {
     "entry_key": "Rodriguez_Farres2025-sg",
     "entry_title": "Real time detection of coordinated bots on Bluesky",
-    "cached_at": "2026-12-08T11:51:07.931570",
-    "metadata": null,
-    "failed": true,
-    "failure_reason": "Could not enrich entry: Rodriguez_Farres2025-sg | No DOI available | Title length: 50 chars | Authors: Rodríguez Farrés, Pol, Masali, Athina... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-08T11:51:07.931578"
+    "cached_at": "2026-12-16T02:32:42.584889",
+    "metadata": {
+      "abstract": "The growing popularity of social media platforms such as X, Instagram, TikTok, and, more recently, Bluesky, has led to an increase in fake data and misinformation. Although fact checking is essential, misinformation is often perceived as true when a post goes viral. Viralization is frequently driven by coordinated activity. While organic coordination can exist, the presence of coordinated bot networks poses a significant threat to information integrity. This paper focuses on real time detection of coordinated bots on Bluesky by identifying common and synchronous behaviour activity. A mixture model is defined in order to validate the identification of coordinated users that reposted the same posts. The model is constructed using a baseline scenario comprising exclusively human activity, serving as a reference for validation.",
+      "keywords": [],
+      "doi": "10.3233/faia250576",
+      "doi_url": "https://doi.org/10.3233/faia250576",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2025-09-22",
+      "citation_count": 0,
+      "reference_count": 0,
+      "venue": "Frontiers in Artificial Intelligence and Applications",
+      "authors": [
+        "Pol Rodríguez Farrés",
+        "Athina Masali",
+        "Jesus Cerquides"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": 0.8374999999999999
+    }
   },
   "d9bf31ef7003dfe5": {
     "entry_key": "Allcott2025-jb",
@@ -10851,6 +10869,36 @@
       "authors": [
         "W Lance Bennett",
         "Marianne Kneuer"
+      ],
+      "subjects": [],
+      "is_open_access": null,
+      "source": "crossref",
+      "confidence_score": null
+    }
+  },
+  "e309b0c66557bc61": {
+    "entry_key": "Huszr2022-sl94",
+    "entry_title": "Algorithmic amplification of politics on Twitter",
+    "cached_at": "2026-12-16T02:33:16.063402",
+    "metadata": {
+      "abstract": "Significance The role of social media in political discourse has been the topic of intense scholarly and public debate. Politicians and commentators from all sides allege that Twitter’s algorithms amplify their opponents’ voices, or silence theirs. Policy makers and researchers have thus called for increased transparency on how algorithms influence exposure to political content on the platform. Based on a massive-scale experiment involving millions of Twitter users, a fine-grained analysis of political parties in seven countries, and 6.2 million news articles shared in the United States, this study carries out the most comprehensive audit of an algorithmic recommender system and its effects on political content. Results unveil that the political right enjoys higher amplification compared to the political left.",
+      "keywords": [],
+      "doi": "10.1073/pnas.2025334119",
+      "doi_url": "https://doi.org/10.1073/pnas.2025334119",
+      "url": null,
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2022-01-05",
+      "citation_count": 338,
+      "reference_count": 42,
+      "venue": "Proceedings of the National Academy of Sciences",
+      "authors": [
+        "Ferenc Huszár",
+        "Sofia Ira Ktena",
+        "Conor O’Brien",
+        "Luca Belli",
+        "Andrew Schlaikjer",
+        "Moritz Hardt"
       ],
       "subjects": [],
       "is_open_access": null,

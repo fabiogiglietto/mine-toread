@@ -1,16 +1,6 @@
 {
   "last_ts": "1797248196.230519",
-  "pending": {
-    "1797248196.230519": {
-      "channel_id": "C0BDU82EBHQ",
-      "user": "UR3895TML",
-      "text": "<https://www.pnas.org/doi/10.1073/pnas.2025334119|pnas.org/doi/10.1073/pnas.2025334119>",
-      "permalink": "https://minesmd.slack.com/archives/C0BDU82EBHQ/p1797248196230519",
-      "first_seen": "2026-12-15T06:18:47.956577+00:00",
-      "doi": "10.1073/pnas.2025334119",
-      "arxiv_id": null
-    }
-  },
+  "pending": {},
   "processed": {
     "1782728446.616189": "Katzenbach2026-sl2e",
     "1782736288.665349": "Slack1782736288-sl09",
@@ -55,7 +45,8 @@
     "1795082973.979639": "Hu2026-sl26",
     "1796232497.073809": "Slack1796232497-sl32",
     "1796311573.586859": "Osman2026-slc6",
-    "1796987795.502129": "Bennett2024-sl78"
+    "1796987795.502129": "Bennett2024-sl78",
+    "1797248196.230519": "Huszr2022-sl94"
   },
   "processed_meta": {
     "Katzenbach2026-sl2e": {
@@ -385,6 +376,14 @@
       "channel_id": "C0BDU82EBHQ",
       "ts": "1796987795.502129",
       "permalink": "https://minesmd.slack.com/archives/C0BDU82EBHQ/p1796987795502129",
+      "pdf_source": "slack_attachment_followup",
+      "submitted_by": "GiadaM. / Uniurb",
+      "submitted_by_id": "UR3895TML"
+    },
+    "Huszr2022-sl94": {
+      "channel_id": "C0BDU82EBHQ",
+      "ts": "1797248196.230519",
+      "permalink": "https://minesmd.slack.com/archives/C0BDU82EBHQ/p1797248196230519",
       "pdf_source": "slack_attachment_followup",
       "submitted_by": "GiadaM. / Uniurb",
       "submitted_by_id": "UR3895TML"
