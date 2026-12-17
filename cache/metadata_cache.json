@@ -2258,11 +2258,11 @@
   "27b58beffba2e773": {
     "entry_key": "Simon2012-pe",
     "entry_title": "Generative AI and News Report 2026: From standalone tools to information infrastructure",
-    "cached_at": "2026-12-09T07:50:05.482871",
+    "cached_at": "2026-12-17T09:24:48.557530",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Simon2012-pe | No DOI available | Title length: 87 chars | Authors: Simon, Felix, Nielsen, Rasmus Kleis... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-09T07:50:05.482880"
+    "last_failure_at": "2026-12-17T09:24:48.557540"
   },
   "320f29b1876c1657": {
     "entry_key": "Fenis2027-sv",
@@ -2982,11 +2982,11 @@
   "db0f972c7ed5152b": {
     "entry_key": "Hackenburg2026-ud",
     "entry_title": "AI systems out-persuade expert humans",
-    "cached_at": "2026-12-09T07:50:00.070986",
+    "cached_at": "2026-12-17T09:24:45.017415",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Hackenburg2026-ud | No DOI available | Title length: 37 chars | Authors: Hackenburg, Kobi, Wagner, Caroline... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-09T07:50:00.070994"
+    "last_failure_at": "2026-12-17T09:24:45.017424"
   },
   "bfa1f148354f42bd": {
     "entry_key": "Heiss2026-qv",
@@ -4462,11 +4462,11 @@
   "f8bb1580430f5ff0": {
     "entry_key": "Nascimento2026-se",
     "entry_title": "Coordinated behavior on far-right WhatsApp groups",
-    "cached_at": "2026-12-09T07:50:11.786940",
+    "cached_at": "2026-12-17T09:24:53.135406",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Nascimento2026-se | No DOI available | Title length: 49 chars | Authors: Nascimento, Fernanda, Monteiro, Jose Maria... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-09T07:50:11.786949"
+    "last_failure_at": "2026-12-17T09:24:53.135414"
   },
   "4aa80c342f5a3f46": {
     "entry_key": "Katzenbach2026-sl2e",
@@ -9903,11 +9903,11 @@
   "7063d301570ced8a": {
     "entry_key": "Colombo2026-hw",
     "entry_title": "Mapping Italy’s most engaged-with actors on social media. An ecosystem perspective and its relevance for political communication",
-    "cached_at": "2026-12-09T07:50:14.998834",
+    "cached_at": "2026-12-17T09:24:57.446779",
     "metadata": null,
     "failed": true,
     "failure_reason": "Could not enrich entry: Colombo2026-hw | No DOI available | Title length: 128 chars | Authors: Colombo, Arianna, Bordignon, Margherita... | APIs: Crossref enabled, Semantic Scholar enabled, ArXiv enabled",
-    "last_failure_at": "2026-12-09T07:50:14.998842"
+    "last_failure_at": "2026-12-17T09:24:57.446787"
   },
   "ab771f349e18d080": {
     "entry_key": "Heft2026-xm",
@@ -10904,6 +10904,40 @@
       "is_open_access": null,
       "source": "crossref",
       "confidence_score": null
+    }
+  },
+  "759176db86fc15b9": {
+    "entry_key": "Matias2026-xi",
+    "entry_title": "Why science needs a new deal with technology companies",
+    "cached_at": "2026-12-17T09:24:36.627040",
+    "metadata": {
+      "abstract": null,
+      "keywords": [],
+      "doi": "10.1038/d41586-026-04047-2",
+      "doi_url": "https://doi.org/10.1038/d41586-026-04047-2",
+      "url": "https://doi.org/10.1038/d41586-026-04047-2",
+      "arxiv_url": null,
+      "pdf_url": null,
+      "publication_date": "2026-12-16",
+      "citation_count": 0,
+      "reference_count": null,
+      "venue": "Nature",
+      "authors": [
+        "J. Nathan Matias",
+        "Rebekah Tromble",
+        "Alondra Nelson",
+        "David M. J. Lazer"
+      ],
+      "subjects": [
+        "New Deal",
+        "Business",
+        "Engineering ethics",
+        "Public relations",
+        "Social media"
+      ],
+      "is_open_access": false,
+      "source": "openalex",
+      "confidence_score": 0.725
     }
   }
 }
