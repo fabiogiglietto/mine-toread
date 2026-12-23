@@ -5,7 +5,7 @@
 # SLACK_ATTRIBUTE_SUGGESTERS) and secrets (GOOGLE_OAUTH_*), not code.
 #
 # One-time local setup:
-#   git remote add upstream https://github.com/fabiogiglietto/toread.git
+#   (the upstream remote is added below when missing)
 #   git config merge.ours.driver true
 set -euo pipefail
 
@@ -13,7 +13,8 @@ cd "$(git rev-parse --show-toplevel)"
 
 if ! git remote get-url upstream >/dev/null 2>&1; then
   echo "Adding upstream remote..."
-  git remote add upstream https://github.com/fabiogiglietto/toread.git
+  # Same owner and host as origin: .../mine-toread -> .../toread
+  git remote add upstream "$(git remote get-url origin | sed 's#mine-toread#toread#')"
 fi
 git config merge.ours.driver true
 
